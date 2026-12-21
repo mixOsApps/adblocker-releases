@@ -1,7 +1,7 @@
 {
-    "versionCode":  26,
-    "versionName":  "0.18.1",
-    "apkUrl":  "https://github.com/mixOsApps/adblocker-releases/releases/download/v0.18.1/mixzen-adblocker-0.18.1.apk",
-    "releaseNotes":  "A cancelled update download now carries on where it stopped, even after the app was closed.",
+    "versionCode":  27,
+    "versionName":  "0.19.0",
+    "apkUrl":  "https://github.com/mixOsApps/adblocker-releases/releases/download/v0.19.0/mixzen-adblocker-0.19.0.apk",
+    "releaseNotes":  "Apps: an \"Open app\" button on an app\u0027s detail screen opens that app.",
     "forceUpdate":  false
 }
