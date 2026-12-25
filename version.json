@@ -1,7 +1,7 @@
 {
-    "versionCode": 28,
-    "versionName": "0.19.1",
-    "apkUrl": "https://github.com/mixOsApps/adblocker-releases/releases/download/v0.19.1/mixzen-adblocker-0.19.1.apk",
-    "releaseNotes": "Fixes a crash that could repeat after opening the app on phones with less memory. Filter updates need far less memory, and larger filter lists can be updated again.",
-    "forceUpdate": false
+    "versionCode":  29,
+    "versionName":  "0.19.2",
+    "apkUrl":  "https://github.com/mixOsApps/adblocker-releases/releases/download/v0.19.2/mixzen-adblocker-0.19.2.apk",
+    "releaseNotes":  "Safer data: if the database is ever damaged while the app is open, the file is now kept and your newest backup is restored at the next start.",
+    "forceUpdate":  false
 }
